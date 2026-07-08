@@ -1,0 +1,1133 @@
+{
+  "title": "中国夏商周至清朝灭亡重大历史事件列表",
+  "source": "基于历史知识的整理",
+  "events": [
+    {
+      "date": "约前2070年",
+      "event": "夏朝建立",
+      "location": "阳城（今河南登封）",
+      "coordinates": [
+        113.03,
+        34.46
+      ],
+      "description": "禹建立夏朝，标志着中国从原始部落联盟进入世袭制王朝国家阶段，是中国历史上第一个奴隶制王朝，开创了近四千年的世袭王位制度。",
+      "key_figures": [
+        "禹",
+        "启",
+        "伯益"
+      ],
+      "is_war": false,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1Gt411d7Ga&autoplay=1",
+      "bilibili_cover": "https://i1.hdslb.com/bfs/archive/7d0aa13b80f26cf1d2ac2c9415868353f275bf65.jpg"
+    },
+    {
+      "date": "约前1600年",
+      "event": "鸣条之战",
+      "location": "鸣条（今山西运城夏县一带）",
+      "coordinates": [
+        111.22,
+        35.14
+      ],
+      "description": "商汤率领方国联军在鸣条击败夏桀，灭亡夏朝，建立商朝。此战是中国历史上有文字记载的第一个王朝更替战争，确立了商朝的统治。",
+      "key_figures": [
+        "商汤",
+        "夏桀",
+        "伊尹"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1Pd4y1q74R&autoplay=1",
+      "bilibili_cover": "https://i2.hdslb.com/bfs/archive/f7df88dafe2de6b49b64ba604ec0d84bfd664074.jpg"
+    },
+    {
+      "date": "约前1046年",
+      "event": "牧野之战",
+      "location": "牧野（今河南新乡辉县）",
+      "coordinates": [
+        113.8,
+        35.46
+      ],
+      "description": "周武王联军与商朝军队在牧野决战，商军奴隶阵前倒戈，商纣王兵败自焚，商朝灭亡。周朝建立，实行分封制，开启八百年周朝统治。",
+      "key_figures": [
+        "周武王",
+        "商纣王",
+        "姜子牙",
+        "周公旦"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1xPNPesEsP&autoplay=1",
+      "bilibili_cover": "https://i2.hdslb.com/bfs/archive/233e5829e9dbdc47113e388034c4df33384344db.jpg"
+    },
+    {
+      "date": "前771年",
+      "event": "犬戎攻破镐京",
+      "location": "镐京（今陕西西安）",
+      "coordinates": [
+        108.93,
+        34.27
+      ],
+      "description": "申侯联合犬戎攻破西周都城镐京，周幽王被杀，西周灭亡。次年周平王东迁至洛邑，史称东周。西周礼乐制度崩坏，进入春秋乱世。",
+      "key_figures": [
+        "周幽王",
+        "周平王",
+        "申侯"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1Za4y1n7fX&autoplay=1",
+      "bilibili_cover": "https://i2.hdslb.com/bfs/archive/6a6b2044ca023e3eb1e227b210c789277166471a.jpg"
+    },
+    {
+      "date": "前356年",
+      "event": "商鞅变法",
+      "location": "咸阳（今陕西咸阳）",
+      "coordinates": [
+        108.7,
+        34.33
+      ],
+      "description": "商鞅在秦孝公支持下推行变法，废除世卿世禄、实行军功爵制、奖励耕战、推行郡县制。变法使秦国国力大增，为日后统一六国奠定制度基础。",
+      "key_figures": [
+        "商鞅",
+        "秦孝公",
+        "甘龙",
+        "杜挚"
+      ],
+      "is_war": false,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV16kWieWEtx&autoplay=1",
+      "bilibili_cover": "https://i2.hdslb.com/bfs/archive/fccaeab75089078e31d6798234db82039a98e441.jpg"
+    },
+    {
+      "date": "前221年",
+      "event": "秦始皇统一六国",
+      "location": "咸阳（今陕西咸阳）",
+      "coordinates": [
+        108.7,
+        34.33
+      ],
+      "description": "秦王嬴政先后灭韩、赵、魏、楚、燕、齐六国，完成统一大业，建立秦朝，自称始皇帝。废除分封制，推行郡县制，统一文字、货币、度量衡，修筑长城。",
+      "key_figures": [
+        "秦始皇",
+        "李斯",
+        "王翦",
+        "蒙恬"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1h3kBYMEpT&autoplay=1",
+      "bilibili_cover": "https://i1.hdslb.com/bfs/archive/e66d7d4089370e40487d36bbf3b6f1d7b2798f32.jpg"
+    },
+    {
+      "date": "前209年",
+      "event": "大泽乡起义",
+      "location": "大泽乡（今安徽宿州）",
+      "coordinates": [
+        116.97,
+        33.63
+      ],
+      "description": "陈胜、吴广率领戍卒在大泽乡揭竿而起，反抗秦朝暴政，建立张楚政权。这是中国历史上第一次大规模农民起义，沉重打击了秦朝统治，引发全国反秦浪潮。",
+      "key_figures": [
+        "陈胜",
+        "吴广",
+        "葛婴"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV15kNpzDE9Y&autoplay=1",
+      "bilibili_cover": "https://i0.hdslb.com/bfs/archive/a2fb11d9e674ea5649a874d136befffeff9ce2c6.jpg"
+    },
+    {
+      "date": "前202年",
+      "event": "楚汉战争结束，汉朝建立",
+      "location": "定陶（今山东菏泽定陶区）",
+      "coordinates": [
+        115.57,
+        35.07
+      ],
+      "description": "刘邦在垓下之战击败项羽，项羽乌江自刎。刘邦于定陶汜水之阳称帝，建立汉朝，定都长安，史称西汉。汉朝承袭秦制并有所损益，开创了四百余年汉家天下。",
+      "key_figures": [
+        "刘邦",
+        "项羽",
+        "韩信",
+        "萧何",
+        "张良"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1V44y1s7s5&autoplay=1",
+      "bilibili_cover": "https://i0.hdslb.com/bfs/archive/47593e8377e2ff5f595c4b687ae45da54dfc05b8.jpg"
+    },
+    {
+      "date": "前138年",
+      "event": "张骞出使西域",
+      "location": "长安（今陕西西安）",
+      "coordinates": [
+        108.93,
+        34.27
+      ],
+      "description": "汉武帝派遣张骞出使西域，开辟丝绸之路。张骞两次出使西域，联络大月氏、乌孙等部，促进了中原与西域的经济文化交流，拓展了汉朝对中亚的认知与影响。",
+      "key_figures": [
+        "张骞",
+        "汉武帝"
+      ],
+      "is_war": false,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1F24y147xU&autoplay=1",
+      "bilibili_cover": "https://i0.hdslb.com/bfs/archive/61f2309be5ac69cae464e5fb370de8daa50be1c1.jpg"
+    },
+    {
+      "date": "8年",
+      "event": "王莽篡汉",
+      "location": "长安（今陕西西安）",
+      "coordinates": [
+        108.93,
+        34.27
+      ],
+      "description": "外戚王莽篡夺汉朝皇位，建立新朝，推行托古改制。其改革因脱离实际、加剧社会矛盾而失败，引发绿林、赤眉起义，新朝仅存十五年即告灭亡。",
+      "key_figures": [
+        "王莽",
+        "刘婴",
+        "王政君"
+      ],
+      "is_war": false,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV16ZYYztEVA&autoplay=1",
+      "bilibili_cover": "https://i1.hdslb.com/bfs/archive/2291a29c28eac1fcbecd46a50d4ecb0bf3741e37.jpg"
+    },
+    {
+      "date": "25年",
+      "event": "东汉建立",
+      "location": "鄗县（今河北邢台柏乡县）",
+      "coordinates": [
+        114.68,
+        37.48
+      ],
+      "description": "刘秀在昆阳之战中大败王莽军后，经过多年征战统一全国，在鄗县称帝，建立东汉，定都洛阳。光武帝刘秀推行休养生息政策，恢复社会经济，史称光武中兴。",
+      "key_figures": [
+        "刘秀",
+        "王莽",
+        "冯异",
+        "邓禹"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1UjfaYtEds&autoplay=1",
+      "bilibili_cover": "https://i0.hdslb.com/bfs/archive/811b2f2c4a23c40d7c14a1f3bfde18a29a00aa65.jpg"
+    },
+    {
+      "date": "184年",
+      "event": "黄巾起义",
+      "location": "巨鹿（今河北邢台平乡县）",
+      "coordinates": [
+        115.03,
+        37.07
+      ],
+      "description": "张角以太平道组织发动黄巾起义，提出苍天已死，黄天当立的口号，起义军头裹黄巾，席卷全国。起义虽被镇压，但东汉名存实亡，军阀割据局面形成，三国时代序幕拉开。",
+      "key_figures": [
+        "张角",
+        "张宝",
+        "张梁",
+        "卢植",
+        "皇甫嵩"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1JQ4y1p7Su&autoplay=1",
+      "bilibili_cover": "https://i2.hdslb.com/bfs/archive/6846f840ba4118e84ee4466d55013188ab175a79.jpg"
+    },
+    {
+      "date": "208年",
+      "event": "赤壁之战",
+      "location": "赤壁（今湖北赤壁市）",
+      "coordinates": [
+        113.88,
+        29.72
+      ],
+      "description": "孙权、刘备联军在长江赤壁一带以火攻大破曹操大军。此战奠定三国鼎立的基础，是中国历史上以少胜多的著名战例，阻止了曹操统一全国的进程。",
+      "key_figures": [
+        "曹操",
+        "孙权",
+        "刘备",
+        "周瑜",
+        "诸葛亮"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1XWE46jEzQ&autoplay=1",
+      "bilibili_cover": "https://i1.hdslb.com/bfs/archive/fd504612006ee11e0d73bb755e98aca95753824e.jpg"
+    },
+    {
+      "date": "280年",
+      "event": "西晋灭吴统一全国",
+      "location": "建业（今江苏南京）",
+      "coordinates": [
+        118.78,
+        32.07
+      ],
+      "description": "晋武帝司马炎发兵伐吴，吴主孙皓投降，三国归晋，西晋实现短暂统一。晋朝实行占田制，但统治阶层迅速腐化，为八王之乱和永嘉之乱埋下祸根。",
+      "key_figures": [
+        "司马炎",
+        "孙皓",
+        "杜预",
+        "王濬"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1qy4y1q7AU&autoplay=1",
+      "bilibili_cover": "https://i1.hdslb.com/bfs/archive/c140c0d4f55946564610c2eddfcd11ff9ecc851d.jpg"
+    },
+    {
+      "date": "383年",
+      "event": "淝水之战",
+      "location": "淝水（今安徽寿县）",
+      "coordinates": [
+        116.78,
+        32.58
+      ],
+      "description": "前秦苻坚率大军南下欲灭东晋，东晋谢玄、谢石率北府兵在淝水以少胜多大败前秦军。风声鹤唳、草木皆兵即源于此战。前秦瓦解，北方再度分裂，东晋得以延续。",
+      "key_figures": [
+        "苻坚",
+        "谢安",
+        "谢玄",
+        "慕容垂",
+        "姚苌"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV17T25YtETn&autoplay=1",
+      "bilibili_cover": "https://i0.hdslb.com/bfs/archive/5701e7bc026a210f2d5e8b6d8a105f7930846e11.jpg"
+    },
+    {
+      "date": "493年",
+      "event": "北魏孝文帝迁都洛阳",
+      "location": "洛阳（今河南洛阳）",
+      "coordinates": [
+        112.45,
+        34.62
+      ],
+      "description": "北魏孝文帝将都城从平城迁至洛阳，全面推行汉化改革，禁止胡服胡语、改汉姓、与汉族通婚、采用汉族典章制度。改革促进了北方民族大融合，为隋唐统一奠定基础。",
+      "key_figures": [
+        "孝文帝",
+        "冯太后",
+        "拓跋澄"
+      ],
+      "is_war": false,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1SeYyzCEBc&autoplay=1",
+      "bilibili_cover": "https://i1.hdslb.com/bfs/archive/c71f18be23a3402b8a28625fcc04b06db1c0c86f.jpg"
+    },
+    {
+      "date": "589年",
+      "event": "隋朝统一南北",
+      "location": "建康（今江苏南京）",
+      "coordinates": [
+        118.78,
+        32.07
+      ],
+      "description": "隋文帝杨坚派晋王杨广率军攻入建康，灭亡陈朝，结束自西晋末年以来近三百年的分裂局面，统一全国。隋朝创立三省六部制和科举制，开凿大运河，影响深远。",
+      "key_figures": [
+        "隋文帝",
+        "杨广",
+        "高颎",
+        "贺若弼"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1jrGiz5EFS&autoplay=1",
+      "bilibili_cover": "https://i1.hdslb.com/bfs/archive/39ca53a72998ec8ed0f1f07dfe90c55733f58a30.jpg"
+    },
+    {
+      "date": "605-610年",
+      "event": "大运河开凿",
+      "location": "洛阳（今河南洛阳）",
+      "coordinates": [
+        112.45,
+        34.62
+      ],
+      "description": "隋炀帝征发数百万民工开凿贯通南北的大运河，以洛阳为中心，北达涿郡，南至余杭，全长两千余公里。大运河加强了南北经济文化交流，成为后世南北交通大动脉。",
+      "key_figures": [
+        "隋炀帝"
+      ],
+      "is_war": false,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1TeCQBPEkq&autoplay=1",
+      "bilibili_cover": "https://i1.hdslb.com/bfs/archive/b59bd4fc1c90cdedcba6ac49adc27c5b02ff4c58.jpg"
+    },
+    {
+      "date": "617年",
+      "event": "晋阳起兵",
+      "location": "晋阳（今山西太原）",
+      "coordinates": [
+        112.55,
+        37.87
+      ],
+      "description": "李渊、李世民父子在晋阳起兵反隋，率兵攻入长安，拥立代王杨侑为帝。次年李渊称帝建立唐朝。晋阳起兵是隋末群雄逐鹿中的关键事件，开启了唐朝近三百年统治。",
+      "key_figures": [
+        "李渊",
+        "李世民",
+        "李建成",
+        "裴寂",
+        "刘文静"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1hP4y1d7T2&autoplay=1",
+      "bilibili_cover": "https://i0.hdslb.com/bfs/archive/750b0fd0c47f612bff7cd47e1e7f066e7bcf2425.jpg"
+    },
+    {
+      "date": "626年",
+      "event": "玄武门之变",
+      "location": "长安（今陕西西安）",
+      "coordinates": [
+        108.93,
+        34.27
+      ],
+      "description": "秦王李世民在长安玄武门发动政变，杀死太子李建成和齐王李元吉，后逼李渊退位。李世民即位为唐太宗，开创贞观之治。玄武门之变是唐朝权力交接的转折点。",
+      "key_figures": [
+        "李世民",
+        "李建成",
+        "李元吉",
+        "李渊",
+        "尉迟敬德"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1rf421v7w4&autoplay=1",
+      "bilibili_cover": "https://i2.hdslb.com/bfs/archive/0b76fc72290da32a51238e86a237e7a66dc1d568.jpg"
+    },
+    {
+      "date": "627-649年",
+      "event": "贞观之治",
+      "location": "长安（今陕西西安）",
+      "coordinates": [
+        108.93,
+        34.27
+      ],
+      "description": "唐太宗李世民在位期间，任用魏征、房玄龄、杜如晦等贤臣，轻徭薄赋，完善科举，虚心纳谏，社会安定，经济复苏，文化繁荣，被后世誉为治世典范，奠定唐朝强盛基础。",
+      "key_figures": [
+        "李世民",
+        "魏征",
+        "房玄龄",
+        "杜如晦",
+        "长孙皇后"
+      ],
+      "is_war": false,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1vG9sBfELC&autoplay=1"
+    },
+    {
+      "date": "690年",
+      "event": "武则天称帝",
+      "location": "洛阳（今河南洛阳）",
+      "coordinates": [
+        112.45,
+        34.62
+      ],
+      "description": "武则天废唐睿宗，称帝改国号为周，成为中国历史上唯一正统女皇帝。她打击门阀士族，推行殿试和武举，奖励农桑，政启开元，治宏贞观，但也任用酷吏，晚年弊政丛生。",
+      "key_figures": [
+        "武则天",
+        "狄仁杰",
+        "来俊臣",
+        "上官婉儿"
+      ],
+      "is_war": false,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1fx411i7FY&autoplay=1",
+      "bilibili_cover": "https://i0.hdslb.com/bfs/archive/6d02013a4bab3706cd5b3b937e5ce8151a219838.jpg"
+    },
+    {
+      "date": "713-741年",
+      "event": "开元盛世",
+      "location": "长安（今陕西西安）",
+      "coordinates": [
+        108.93,
+        34.27
+      ],
+      "description": "唐玄宗李隆基在位前期励精图治，任用姚崇、宋璟等贤相，整顿吏治，发展经济，唐朝国力达到鼎盛，人口增至约八千万。长安成为国际性大都会，文化空前繁荣，诗歌、艺术成就辉煌。",
+      "key_figures": [
+        "唐玄宗",
+        "姚崇",
+        "宋璟",
+        "张九龄",
+        "李白"
+      ],
+      "is_war": false,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1rZoCYGE8p&autoplay=1",
+      "bilibili_cover": "https://i2.hdslb.com/bfs/archive/8a6d15dc9ca11dc5c5a25bdb79aa5dc867241688.jpg"
+    },
+    {
+      "date": "755-763年",
+      "event": "安史之乱",
+      "location": "范阳（今北京西南）",
+      "coordinates": [
+        116.14,
+        39.74
+      ],
+      "description": "安禄山、史思明发动叛乱，攻陷长安、洛阳，唐玄宗逃往蜀地。叛乱持续八年，虽被平定，但唐朝由盛转衰，藩镇割据、宦官专权局面形成，人口锐减，经济重心开始南移。",
+      "key_figures": [
+        "安禄山",
+        "史思明",
+        "唐玄宗",
+        "郭子仪",
+        "李光弼"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV171Gm6cER4&autoplay=1",
+      "bilibili_cover": "https://i1.hdslb.com/bfs/archive/7465412445869df0f08836fe4f5dff0b2927e2ae.jpg"
+    },
+    {
+      "date": "875-884年",
+      "event": "黄巢起义",
+      "location": "冤句（今山东菏泽）",
+      "coordinates": [
+        115.48,
+        35.23
+      ],
+      "description": "黄巢率领农民起义军转战大半个中国，一度攻占长安，建立大齐政权。起义沉重打击了唐朝统治和门阀士族势力，诗句冲天香阵透长安，满城尽带黄金甲流传至今。",
+      "key_figures": [
+        "黄巢",
+        "王仙芝",
+        "尚让",
+        "唐僖宗"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV19scnegEAr&autoplay=1",
+      "bilibili_cover": "https://i2.hdslb.com/bfs/archive/afa7ba344d646f360090b45a582dd3edb2a7d05c.jpg"
+    },
+    {
+      "date": "960年",
+      "event": "陈桥兵变",
+      "location": "陈桥驿（今河南新乡封丘县）",
+      "coordinates": [
+        114.42,
+        35.03
+      ],
+      "description": "后周将领赵匡胤在陈桥驿被部下黄袍加身，拥立为帝，回师开封，建立宋朝，定都东京开封府，史称北宋。赵匡胤杯酒释兵权，削弱武将权力，重文轻武国策由此确立。",
+      "key_figures": [
+        "赵匡胤",
+        "石守信",
+        "高怀德",
+        "赵普"
+      ],
+      "is_war": false,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1UbxTe4EX6&autoplay=1",
+      "bilibili_cover": "https://i1.hdslb.com/bfs/archive/8aa615c7da71f3782791aaa38b9e2024a0ce191c.jpg"
+    },
+    {
+      "date": "1005年",
+      "event": "澶渊之盟",
+      "location": "澶州（今河南濮阳）",
+      "coordinates": [
+        115.03,
+        35.77
+      ],
+      "description": "北宋与辽国在澶州订立和约，宋辽约为兄弟之国，宋每年给辽岁币银十万两、绢二十万匹。澶渊之盟结束了宋辽二十五年战争，维持了百余年和好局面，但也加重了北宋财政负担。",
+      "key_figures": [
+        "宋真宗",
+        "寇准",
+        "萧太后",
+        "辽圣宗"
+      ],
+      "is_war": false,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1psDCBXEYP&autoplay=1",
+      "bilibili_cover": "https://i1.hdslb.com/bfs/archive/7fc935ad89f2d335d8524e20db430ba239c9c937.jpg"
+    },
+    {
+      "date": "1069年",
+      "event": "王安石变法",
+      "location": "开封（今河南开封）",
+      "coordinates": [
+        114.31,
+        34.8
+      ],
+      "description": "宋神宗任命王安石为参知政事推行变法，实施青苗法、募役法、方田均税法、保甲法等措施，旨在富国强兵。变法因触动既得利益集团而阻力重重，神宗死后新法大多被废。",
+      "key_figures": [
+        "王安石",
+        "宋神宗",
+        "司马光",
+        "苏轼",
+        "吕惠卿"
+      ],
+      "is_war": false,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1oz421a7AV&autoplay=1",
+      "bilibili_cover": "https://i1.hdslb.com/bfs/archive/e750023e50a07440853cc9cbf2b11c1758fd819e.jpg"
+    },
+    {
+      "date": "1115年",
+      "event": "金朝建立",
+      "location": "会宁（今黑龙江哈尔滨阿城区）",
+      "coordinates": [
+        126.96,
+        45.54
+      ],
+      "description": "女真族首领完颜阿骨打统一女真各部，在会宁称帝，建立大金国，年号收国。金朝建立后迅速攻灭辽国和北宋，成为当时中国北方最强大的政权，统治范围远至江淮以北。",
+      "key_figures": [
+        "完颜阿骨打",
+        "完颜晟",
+        "完颜宗翰",
+        "完颜宗望"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1XxES6VETf&autoplay=1",
+      "bilibili_cover": "https://i1.hdslb.com/bfs/archive/2a66e1caed9a0b3e067f9c92201fdffda13fc96d.jpg"
+    },
+    {
+      "date": "1127年",
+      "event": "靖康之变",
+      "location": "开封（今河南开封）",
+      "coordinates": [
+        114.31,
+        34.8
+      ],
+      "description": "金军攻破北宋都城开封，俘虏宋徽宗、宋钦宗二帝及大量宗室、官员北去，北宋灭亡。康王赵构南渡即位，建立南宋。靖康之耻是汉族历史上极为惨痛的记忆，激发了后世无数抗金志士。",
+      "key_figures": [
+        "宋徽宗",
+        "宋钦宗",
+        "宋高宗",
+        "完颜宗望",
+        "李纲"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV17x4y1m7tZ&autoplay=1",
+      "bilibili_cover": "https://i1.hdslb.com/bfs/archive/32b266cb92c870fad4607ec37c637bc11db84ac8.jpg"
+    },
+    {
+      "date": "1140年",
+      "event": "郾城大捷",
+      "location": "郾城（今河南漯河郾城区）",
+      "coordinates": [
+        113.99,
+        33.59
+      ],
+      "description": "岳飞率领岳家军在郾城与金兀术精锐骑兵大战，大破金军铁浮屠和拐子马，取得重大胜利。郾城大捷是南宋抗金战争的巅峰之战，但随后宋高宗、秦桧连下十二道金牌催岳飞班师。",
+      "key_figures": [
+        "岳飞",
+        "金兀术",
+        "宋高宗",
+        "秦桧",
+        "牛皋"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1sjUNY7Ew6&autoplay=1",
+      "bilibili_cover": "https://i1.hdslb.com/bfs/archive/9ecbb832f574e96b343f31d725bbf129a079a010.jpg"
+    },
+    {
+      "date": "1206年",
+      "event": "成吉思汗统一蒙古",
+      "location": "斡难河上游（今蒙古国肯特省）",
+      "coordinates": [
+        109.5,
+        48.5
+      ],
+      "description": "铁木真在斡难河源头召开忽里台大会，被推举为大汗，尊号成吉思汗，建立大蒙古国。成吉思汗随即发动大规模对外扩张，蒙古骑兵横扫欧亚大陆，改变了世界历史格局。",
+      "key_figures": [
+        "成吉思汗",
+        "窝阔台",
+        "木华黎",
+        "速不台"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1sz4y1s7zr&autoplay=1",
+      "bilibili_cover": "https://i1.hdslb.com/bfs/archive/6db953a5ba2a8d7983dd41d42386e842395b6ed0.jpg"
+    },
+    {
+      "date": "1234年",
+      "event": "蒙古灭金",
+      "location": "蔡州（今河南驻马店汝南县）",
+      "coordinates": [
+        114.36,
+        33.01
+      ],
+      "description": "蒙古与南宋联军攻破金朝最后据点蔡州，金哀宗自杀，金朝灭亡。金朝灭亡后，蒙古与南宋之间失去了战略缓冲，双方矛盾迅速激化，蒙古随后将主要进攻目标转向南宋。",
+      "key_figures": [
+        "窝阔台",
+        "金哀宗",
+        "孟珙",
+        "拖雷"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1hQ4y1w7v1&autoplay=1",
+      "bilibili_cover": "https://i1.hdslb.com/bfs/archive/2b65bed04eb3e3dc436d638731d926d2eb7e62eb.jpg"
+    },
+    {
+      "date": "1271年",
+      "event": "元朝建立",
+      "location": "开平（今内蒙古锡林郭勒盟正蓝旗）",
+      "coordinates": [
+        116.1,
+        42.35
+      ],
+      "description": "忽必烈取《易经》大哉乾元之意，建国号为大元，正式建立元朝。次年定都大都。元朝是中国历史上第一个由少数民族建立的大一统王朝，疆域空前辽阔，行省制度沿用至今。",
+      "key_figures": [
+        "忽必烈",
+        "刘秉忠",
+        "许衡"
+      ],
+      "is_war": false,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1FBTEzRESa&autoplay=1",
+      "bilibili_cover": "https://i2.hdslb.com/bfs/archive/5bb9111088a0a98a739fcecb754ad0e101c3abe7.jpg"
+    },
+    {
+      "date": "1279年",
+      "event": "崖山海战",
+      "location": "崖山（今广东江门新会区）",
+      "coordinates": [
+        113.08,
+        22.38
+      ],
+      "description": "元军与张世杰率领的南宋水师在崖山展开决战，宋军全军覆没。左丞相陆秀夫背负年幼的宋帝赵昺投海殉国，十万军民随之跳海，南宋彻底灭亡，元朝统一全国。",
+      "key_figures": [
+        "张世杰",
+        "陆秀夫",
+        "文天祥",
+        "赵昺"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1r7W2enE4U&autoplay=1",
+      "bilibili_cover": "https://i2.hdslb.com/bfs/archive/129870cac929a908a29850f92cef98168ae29539.jpg"
+    },
+    {
+      "date": "1351年",
+      "event": "红巾军起义",
+      "location": "颍州（今安徽阜阳）",
+      "coordinates": [
+        115.82,
+        32.89
+      ],
+      "description": "韩山童、刘福通在颍州以白莲教为号召发动起义，头裹红巾，称红巾军。起义迅速席卷大江南北，元末群雄并起，朱元璋在郭子兴部崛起，最终推翻元朝统治。",
+      "key_figures": [
+        "韩山童",
+        "刘福通",
+        "朱元璋",
+        "郭子兴",
+        "徐寿辉"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1Em421g7nf&autoplay=1",
+      "bilibili_cover": "https://i1.hdslb.com/bfs/archive/369a96e370a0ce3b65ed0eee4b3c4cd19d59af52.jpg"
+    },
+    {
+      "date": "1368年",
+      "event": "明朝建立",
+      "location": "应天府（今江苏南京）",
+      "coordinates": [
+        118.78,
+        32.07
+      ],
+      "description": "朱元璋在应天府称帝，国号大明，年号洪武。随后派徐达、常遇春北伐，攻占大都，元顺帝北逃，元朝灭亡。明朝建立后废除丞相制，设锦衣卫，强化皇权，推行休养生息政策。",
+      "key_figures": [
+        "朱元璋",
+        "徐达",
+        "常遇春",
+        "刘基",
+        "李善长"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1PN4y1H7wM&autoplay=1",
+      "bilibili_cover": "https://i0.hdslb.com/bfs/archive/573d417a464a18454c23a9cc535fa50d815cff7d.jpg"
+    },
+    {
+      "date": "1405-1433年",
+      "event": "郑和下西洋",
+      "location": "刘家港（今江苏苏州太仓）",
+      "coordinates": [
+        121.13,
+        31.45
+      ],
+      "description": "明成祖朱棣派遣郑和率领庞大船队七次下西洋，远航至东南亚、印度洋、阿拉伯半岛和东非。郑和船队规模浩大，宣扬国威，加强朝贡贸易，是世界航海史上的伟大壮举。",
+      "key_figures": [
+        "郑和",
+        "明成祖",
+        "王景弘"
+      ],
+      "is_war": false,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1Y281zCEgw&autoplay=1",
+      "bilibili_cover": "https://i2.hdslb.com/bfs/archive/b5ceab1da0cf4d10c99c9abc1c5a81ab9fbdc829.jpg"
+    },
+    {
+      "date": "1421年",
+      "event": "明成祖迁都北京",
+      "location": "北京",
+      "coordinates": [
+        116.41,
+        39.9
+      ],
+      "description": "明成祖朱棣正式迁都北京，改北平为北京，以南京为留都。迁都北京加强了明朝对北方的控制，确立了北京此后六百余年作为中国政治中心的地位，紫禁城及皇城建设同期展开。",
+      "key_figures": [
+        "明成祖",
+        "蒯祥"
+      ],
+      "is_war": false,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1SD4y177PV&autoplay=1",
+      "bilibili_cover": "https://i0.hdslb.com/bfs/archive/42b7fc5ff25acbe4c1015aba009e61adbdcd6658.jpg"
+    },
+    {
+      "date": "1449年",
+      "event": "土木堡之变",
+      "location": "土木堡（今河北张家口怀来县）",
+      "coordinates": [
+        115.52,
+        40.42
+      ],
+      "description": "明英宗朱祁镇在太监王振怂恿下亲征瓦剌，在土木堡被也先率领的瓦剌军包围，明军全军覆没，英宗被俘。此事是明朝由盛转衰的转折点，北京险些失守，后于谦率军民保卫北京成功。",
+      "key_figures": [
+        "明英宗",
+        "于谦",
+        "也先",
+        "王振",
+        "景泰帝"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1MrGU6XESa&autoplay=1",
+      "bilibili_cover": "https://i0.hdslb.com/bfs/archive/3a190823c8285ab069fc19e9f00fc9a55323600d.jpg"
+    },
+    {
+      "date": "1555-1567年",
+      "event": "戚继光抗倭",
+      "location": "台州（今浙江台州）",
+      "coordinates": [
+        121.42,
+        28.66
+      ],
+      "description": "戚继光在浙江、福建沿海组建戚家军，创鸳鸯阵，屡次大败倭寇，平定东南沿海倭患。戚继光抗倭是明朝中期捍卫海疆的重要战争，保护了沿海人民生命财产安全，维护了国家主权。",
+      "key_figures": [
+        "戚继光",
+        "俞大猷",
+        "胡宗宪",
+        "王直"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1v1AoeJEeh&autoplay=1",
+      "bilibili_cover": "https://i2.hdslb.com/bfs/archive/86807fec5b06470585e915d5baa1517ea3fdb53e.jpg"
+    },
+    {
+      "date": "1572-1582年",
+      "event": "张居正改革",
+      "location": "北京",
+      "coordinates": [
+        116.41,
+        39.9
+      ],
+      "description": "内阁首辅张居正在明神宗支持下推行改革，实施考成法、一条鞭法，整顿吏治，清丈土地，整顿边防。改革使明朝财政状况好转，国库充盈，社会矛盾有所缓和，史称万历中兴。",
+      "key_figures": [
+        "张居正",
+        "明神宗",
+        "冯保",
+        "戚继光"
+      ],
+      "is_war": false,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1CFy5BREqQ&autoplay=1",
+      "bilibili_cover": "https://i0.hdslb.com/bfs/archive/e3f9aba3d623199cb48e82ad47609eafedf9ffe9.jpg"
+    },
+    {
+      "date": "1616年",
+      "event": "后金建立",
+      "location": "赫图阿拉（今辽宁抚顺新宾县）",
+      "coordinates": [
+        125.1,
+        41.5
+      ],
+      "description": "努尔哈赤统一女真各部，在赫图阿拉称汗，建立大金国，史称后金。努尔哈赤创建八旗制度，发布七大恨誓师伐明，后金迅速崛起为明朝在东北的最大威胁。",
+      "key_figures": [
+        "努尔哈赤",
+        "皇太极",
+        "代善",
+        "阿敏"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1Sny3YPE11&autoplay=1",
+      "bilibili_cover": "https://i2.hdslb.com/bfs/archive/d7a856f7461eaf4ed38824b540322ee53cbe32d5.jpg"
+    },
+    {
+      "date": "1644年",
+      "event": "李自成攻占北京，明朝灭亡",
+      "location": "北京",
+      "coordinates": [
+        116.41,
+        39.9
+      ],
+      "description": "李自成率领大顺军攻破北京，崇祯帝朱由检在煤山自缢，明朝灭亡。随后吴三桂引清军入关，清军击败大顺军，迁都北京，开始了清朝对全国的统治，历史进入新的阶段。",
+      "key_figures": [
+        "李自成",
+        "崇祯帝",
+        "吴三桂",
+        "多尔衮",
+        "刘宗敏"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1wh4y1z77F&autoplay=1",
+      "bilibili_cover": "https://i1.hdslb.com/bfs/archive/06f6d4ac5506694cec657117daf6641c06959e1f.jpg"
+    },
+    {
+      "date": "1662年",
+      "event": "郑成功收复台湾",
+      "location": "台湾（今台湾台南）",
+      "coordinates": [
+        120.2,
+        22.99
+      ],
+      "description": "郑成功率领大军从金门出发，横渡台湾海峡，经过九个月围攻，迫使荷兰殖民者投降，收复被荷兰占据三十八年的台湾。郑成功建立明郑政权，对台湾进行开发和建设。",
+      "key_figures": [
+        "郑成功",
+        "何廷斌",
+        "揆一"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV193EezmEPS&autoplay=1",
+      "bilibili_cover": "https://i2.hdslb.com/bfs/archive/a81a430ef5a3228ed341b980a1aa5d5c63a4d39f.jpg"
+    },
+    {
+      "date": "1683年",
+      "event": "清朝统一台湾",
+      "location": "台湾（今台湾台南）",
+      "coordinates": [
+        120.2,
+        22.99
+      ],
+      "description": "康熙帝派施琅率水师攻占澎湖，郑克塽投降，清朝统一台湾，结束了明郑政权在台湾二十一年的统治。次年设台湾府，隶属福建省，台湾正式纳入清朝版图。",
+      "key_figures": [
+        "康熙帝",
+        "施琅",
+        "郑克塽",
+        "姚启圣"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV17t4y1g7Rq&autoplay=1",
+      "bilibili_cover": "https://i2.hdslb.com/bfs/archive/20df6c4d083aa5e62c3a6c97faf3532b19cefdf9.jpg"
+    },
+    {
+      "date": "1685-1686年",
+      "event": "雅克萨之战",
+      "location": "雅克萨（今俄罗斯阿尔巴津）",
+      "coordinates": [
+        122.5,
+        53.4
+      ],
+      "description": "清朝与沙皇俄国在黑龙江流域雅克萨进行两次战役，清军获胜，击败沙俄侵略者。战后双方签订《尼布楚条约》，划定中俄东段边界，这是中国与西方国家签订的第一个平等边界条约。",
+      "key_figures": [
+        "康熙帝",
+        "彭春",
+        "萨布素",
+        "托尔布津"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1fHdwB3EDv&autoplay=1",
+      "bilibili_cover": "https://i1.hdslb.com/bfs/archive/fbde2c644035b7f4f61fe5c6e5fa5606fe4bd331.jpg"
+    },
+    {
+      "date": "1722-1735年",
+      "event": "摊丁入亩",
+      "location": "北京",
+      "coordinates": [
+        116.41,
+        39.9
+      ],
+      "description": "雍正帝推行摊丁入亩改革，将人头税并入土地税征收，废除了实行两千多年的人头税。改革减轻了无地少地农民的负担，放松了国家对人口的控制，促进了人口增长和商品经济发展。",
+      "key_figures": [
+        "雍正帝",
+        "张廷玉",
+        "鄂尔泰",
+        "李卫"
+      ],
+      "is_war": false,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1uFqnBeERY&autoplay=1",
+      "bilibili_cover": "https://i1.hdslb.com/bfs/archive/ec35fb8620bbcfe9b18fea44be6c6da6e14d1986.jpg"
+    },
+    {
+      "date": "1755-1759年",
+      "event": "平定准噶尔",
+      "location": "伊犁（今新疆伊犁）",
+      "coordinates": [
+        81.32,
+        43.92
+      ],
+      "description": "乾隆帝派遣大军平定准噶尔部叛乱，彻底击败达瓦齐、阿睦尔撒纳势力，随后平定大小和卓叛乱，设伊犁将军管辖新疆。清朝疆域达到极盛，奠定了近代中国版图的基础。",
+      "key_figures": [
+        "乾隆帝",
+        "兆惠",
+        "班第",
+        "阿桂"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1LJR5BMEf6&autoplay=1",
+      "bilibili_cover": "https://i0.hdslb.com/bfs/archive/944fa1420c49733cf75b21b3718755d5409f6725.jpg"
+    },
+    {
+      "date": "1796-1804年",
+      "event": "白莲教起义",
+      "location": "襄阳（今湖北襄阳）",
+      "coordinates": [
+        112.2,
+        32.08
+      ],
+      "description": "川楚陕白莲教大起义爆发，波及五省，持续九年，是清朝中期规模最大的农民起义。起义沉重打击了清朝统治，消耗了国库大量银两，八旗、绿营战斗力低下暴露无遗，清朝由盛转衰。",
+      "key_figures": [
+        "王聪儿",
+        "姚之富",
+        "嘉庆帝",
+        "勒保",
+        "明亮"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1kXZBYPEZb&autoplay=1",
+      "bilibili_cover": "https://i2.hdslb.com/bfs/archive/00eb45356a9d09480125a324ce1a6d51bfa223c5.jpg"
+    },
+    {
+      "date": "1839年",
+      "event": "虎门销烟",
+      "location": "虎门（今广东东莞）",
+      "coordinates": [
+        113.67,
+        22.82
+      ],
+      "description": "钦差大臣林则徐在广东虎门海滩当众销毁收缴的英美鸦片两万余箱。虎门销烟是中国人民反抗鸦片毒害的正义行动，彰显了民族尊严，但也成为英国发动鸦片战争的借口。",
+      "key_figures": [
+        "林则徐",
+        "邓廷桢",
+        "关天培"
+      ],
+      "is_war": false,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1CZfsBdEjc&autoplay=1",
+      "bilibili_cover": "https://i0.hdslb.com/bfs/archive/bbf10cca503c2f262c04edd5a88836e79416bbb8.jpg"
+    },
+    {
+      "date": "1840-1842年",
+      "event": "鸦片战争",
+      "location": "广州（今广东广州）",
+      "coordinates": [
+        113.26,
+        23.13
+      ],
+      "description": "英国以虎门销烟为借口发动侵华战争，英军攻陷定海、厦门、宁波、镇江，兵临南京城下。清政府被迫签订中国近代史上第一个不平等条约《南京条约》，中国开始沦为半殖民地半封建社会。",
+      "key_figures": [
+        "道光帝",
+        "林则徐",
+        "琦善",
+        "义律",
+        "璞鼎查"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV16aKbz1Ebu&autoplay=1",
+      "bilibili_cover": "https://i0.hdslb.com/bfs/archive/36969dfb8cf8d8d34e931be54cb536969b5e1deb.jpg"
+    },
+    {
+      "date": "1851-1864年",
+      "event": "太平天国运动",
+      "location": "金田（今广西贵港桂平市）",
+      "coordinates": [
+        110.08,
+        23.4
+      ],
+      "description": "洪秀全在广西金田村发动起义，建立太平天国，定都天京。太平军席卷半壁江山，持续十四年，是中国历史上规模最大的农民战争。运动虽被镇压，但极大削弱了清朝统治，推动了洋务运动兴起。",
+      "key_figures": [
+        "洪秀全",
+        "杨秀清",
+        "石达开",
+        "曾国藩",
+        "李鸿章"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1UF411S7zM&autoplay=1",
+      "bilibili_cover": "https://i0.hdslb.com/bfs/archive/a34a37cc70dec733ba583188fd3b7a1213c229fa.jpg"
+    },
+    {
+      "date": "1860年",
+      "event": "火烧圆明园",
+      "location": "圆明园（今北京海淀）",
+      "coordinates": [
+        116.3,
+        40.01
+      ],
+      "description": "英法联军攻占北京，洗劫并焚毁圆明园。这座经营一百五十余年、被誉为万园之园的皇家园林化为废墟。同年清政府签订《北京条约》，中国半殖民地化程度进一步加深。",
+      "key_figures": [
+        "咸丰帝",
+        "恭亲王奕訢",
+        "额尔金",
+        "葛罗"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1g6kMBjELa&autoplay=1",
+      "bilibili_cover": "https://i0.hdslb.com/bfs/archive/603ab403a9978d89bc4ca1da193f16d8b805d4f3.jpg"
+    },
+    {
+      "date": "1861-1895年",
+      "event": "洋务运动",
+      "location": "安庆（今安徽安庆）",
+      "coordinates": [
+        117.05,
+        30.53
+      ],
+      "description": "清朝统治集团中的洋务派以自强、求富为口号，兴办近代军事工业和民用企业，创办新式学堂，编练新式海军。洋务运动是中国近代化的开端，但甲午战争惨败宣告洋务运动破产。",
+      "key_figures": [
+        "曾国藩",
+        "李鸿章",
+        "左宗棠",
+        "张之洞",
+        "奕訢"
+      ],
+      "is_war": false,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV13d5EzZEcK&autoplay=1",
+      "bilibili_cover": "https://i2.hdslb.com/bfs/archive/874ae18d73895d4ad9e71ffe2772c04ebce1fa8c.jpg"
+    },
+    {
+      "date": "1894-1895年",
+      "event": "甲午战争",
+      "location": "黄海",
+      "coordinates": [
+        123,
+        38
+      ],
+      "description": "日本发动侵华战争，清军在朝鲜半岛和黄海连战连败，北洋水师在黄海海战中几乎全军覆没，日军占领旅顺、威海卫。清政府被迫签订《马关条约》，割让台湾，赔偿巨款，民族危机空前深重。",
+      "key_figures": [
+        "李鸿章",
+        "丁汝昌",
+        "邓世昌",
+        "伊藤博文",
+        "山县有朋"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1F1EfzaEeB&autoplay=1",
+      "bilibili_cover": "https://i2.hdslb.com/bfs/archive/7108d1bcc235749e52372a811b37112473c4c468.jpg"
+    },
+    {
+      "date": "1898年",
+      "event": "戊戌变法",
+      "location": "北京",
+      "coordinates": [
+        116.41,
+        39.9
+      ],
+      "description": "光绪帝在康有为、梁启超等维新派支持下推行变法，涉及政治、经济、军事、教育诸多领域，旨在救亡图存。变法因触动顽固派利益，仅持续一百零三天即被慈禧发动政变镇压，史称百日维新。",
+      "key_figures": [
+        "光绪帝",
+        "康有为",
+        "梁启超",
+        "谭嗣同",
+        "慈禧太后"
+      ],
+      "is_war": false,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1Rf7RzGEnm&autoplay=1",
+      "bilibili_cover": "https://i1.hdslb.com/bfs/archive/9ce7cb2f088ad8053c65f1ff208a4c67361a194b.jpg"
+    },
+    {
+      "date": "1900年",
+      "event": "八国联军侵华",
+      "location": "北京",
+      "coordinates": [
+        116.41,
+        39.9
+      ],
+      "description": "英、法、德、俄、美、日、意、奥八国组成联军攻占北京，慈禧太后携光绪帝逃往西安。清政府被迫签订丧权辱国的《辛丑条约》，赔款四亿五千万两白银，中国完全沦为半殖民地半封建社会。",
+      "key_figures": [
+        "慈禧太后",
+        "光绪帝",
+        "李鸿章",
+        "瓦德西",
+        "袁世凯"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1XnjxzQEM9&autoplay=1",
+      "bilibili_cover": "https://i2.hdslb.com/bfs/archive/7edd87b9095bcb694f2c42bea7036d67552f2a45.jpg"
+    },
+    {
+      "date": "1911年",
+      "event": "辛亥革命",
+      "location": "武昌（今湖北武汉）",
+      "coordinates": [
+        114.31,
+        30.59
+      ],
+      "description": "武昌新军工程第八营打响起义第一枪，革命党人迅速占领武昌城，成立湖北军政府。各省纷纷响应独立，清朝统治土崩瓦解。1912年2月12日，清帝溥仪退位，延续两千余年的君主专制制度终结。",
+      "key_figures": [
+        "孙中山",
+        "黄兴",
+        "黎元洪",
+        "袁世凯",
+        "宋教仁"
+      ],
+      "is_war": true,
+      "bilibili_url": "https://player.bilibili.com/player.html?bvid=BV1Wd7QzmEsN&autoplay=1",
+      "bilibili_cover": "https://i2.hdslb.com/bfs/archive/61e0cb6e4ade4a564debc65d6ac6b576cc2f179c.jpg"
+    }
+  ]
+}
